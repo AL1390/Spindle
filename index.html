@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script>document.documentElement.classList.add(matchMedia("(prefers-reduced-motion: reduce)").matches ? "still" : "motion")</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spindle for Mac: a turntable and listening room for your desktop</title>
+  <meta name="description" content="Spindle for Mac puts a turntable and a warm listening room on your desktop. It plays along with Apple Music and Spotify. Try it free for 3 days.">
+  <link rel="canonical" href="https://spindlemac.com/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Spindle for Mac">
+  <meta property="og:title" content="Spindle for Mac: a turntable and listening room for your desktop">
+  <meta property="og:description" content="A turntable and a warm listening room on your Mac's desktop. It plays along with Apple Music and Spotify. Free for 3 days.">
+  <meta property="og:url" content="https://spindlemac.com/">
+  <meta property="og:image" content="https://spindlemac.com/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://spindlemac.com/preview.jpg">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Spindle for Mac","alternateName":["Spindle","Spindle Mac"],"operatingSystem":"macOS 14 or later","applicationCategory":"MultimediaApplication","description":"A turntable and a warm listening room on your Mac's desktop. It plays along with Apple Music and Spotify.","url":"https://spindlemac.com/","sameAs":["https://www.instagram.com/spindleformac/","https://www.tiktok.com/@spindleformac"],"image":"https://spindlemac.com/preview.jpg","offers":{"@type":"Offer","price":"9.99","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+  <link rel="stylesheet" href="next.css">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="intro" id="intro" aria-hidden="true">
+    <video id="introVideo" muted playsinline preload="auto"><source src="assets/loading.webm" type="video/webm"><source src="assets/loading.mp4" type="video/mp4"></video>
+  </div>
+
+  <header class="top">
+    <a class="logo" href="#top" aria-label="Spindle home"><canvas class="logo-canvas" width="360" height="180" aria-hidden="true"></canvas><img class="logo-light" src="assets/logo-light.png" alt="" aria-hidden="true"><video class="logo-src" muted loop playsinline autoplay aria-hidden="true"><source src="assets/logo-idle.mp4" type="video/mp4"></video></a>
+    <nav class="top-nav" aria-label="Main">
+      <a href="#hours">A day in it</a>
+      <a href="#walls">The walls</a>
+      <a href="#more">What it does</a>
+      <a class="buy" href="#acquire" data-buy>Buy for <span data-price="sale">$9.99</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. The lamp comes on -->
+    <section class="open" id="top" aria-labelledby="open-title">
+      <div class="room-art" id="openArt">
+        <img class="layer dark" src="pics/hero-night.jpg" alt="The Listening Room at night: a ribbed glass lamp glowing over a walnut desk, a turntable, and a record sleeve on its stand." fetchpriority="high">
+      </div>
+      <div class="open-words">
+        <h1 id="open-title"><span>Your music</span> <span>deserves a room.</span></h1>
+        <p>Spindle is a turntable and a listening room that live on your Mac's desktop. Play something in Apple Music or Spotify and the room plays along.</p>
+        <div class="cta">
+          <a class="pill solid" href="#acquire" data-buy>Buy for <span data-price="sale">$9.99</span></a>
+          <a class="pill" href="#download" data-download>Try it free for 3 days</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. A day in the room: the scroll is the clock -->
+    <section class="hours" id="hours" aria-labelledby="hours-title">
+      <div class="pin">
+        <div class="room-art">
+          <img class="layer" id="hDay" src="pics/day.jpg" alt="The desk on a sunny afternoon, blind stripes across the wall" loading="lazy">
+          <img class="layer" id="hDusk" src="pics/dusk.jpg" alt="" aria-hidden="true" loading="lazy">
+          <img class="layer" id="hNight" src="pics/night.jpg" alt="" aria-hidden="true" loading="lazy">
+        </div>
+        <div class="hours-words">
+          <h2 id="hours-title">It keeps your hours.</h2>
+          <p class="clock" id="clock" aria-hidden="true">2:10 pm</p>
+          <div class="says" aria-live="polite">
+            <p class="on">Light Mode is a sunny afternoon, with sun through the blinds.</p>
+            <p>As evening comes, the sunset climbs the wall and the lamp takes over.</p>
+            <p>Dark Mode is night: the lamp, the strip behind the desk, the speakers.</p>
+          </div>
+        </div>
+        <div class="day-line" aria-hidden="true"><i id="dayFill"></i></div>
+      </div>
+    </section>
+
+    <!-- 3. The walls -->
+    <section class="walls" id="walls" aria-labelledby="walls-title">
+      <div class="pin">
+        <div class="room-art" id="wallArt" aria-live="polite"></div>
+        <div class="walls-words">
+          <h2 id="walls-title">Dress the wall.</h2>
+          <p>Fifty-three finishes, from old limewash to slatted wood. Every light in the room falls across them, and each change fades in.</p>
+          <p class="wall-name" id="wallName">Original paint</p>
+        </div>
+        <div class="swatches" id="swatches" role="radiogroup" aria-label="Wall"></div>
+      </div>
+    </section>
+
+    <!-- Frames: the same wall, hung three ways -->
+    <section class="frames" id="frames" aria-labelledby="frames-title">
+      <div class="play-head">
+        <h2 id="frames-title">Hang what you love.</h2>
+        <p>Up to nine frames in old gilt, wood or metal, holding your photos or Spindle's own prints. Each throws its own shadow, which changes with where you hang it.</p>
+      </div>
+      <figure class="hang" id="hang">
+        <div class="set on"><img class="layer" src="pics/frames-gilt-day.jpg" alt="Five gilt frames on green plaster above the turntable" loading="lazy"><img class="layer twin" src="pics/frames-gilt-night.jpg" alt="" aria-hidden="true" loading="lazy"></div>
+        <div class="set"><img class="layer" src="pics/frames-wood-day.jpg" alt="Five wooden frames on rose limewash" loading="lazy"><img class="layer twin" src="pics/frames-wood-night.jpg" alt="" aria-hidden="true" loading="lazy"></div>
+        <div class="set"><img class="layer" src="pics/frames-metal-day.jpg" alt="Five metal frames on ink seagrass paper" loading="lazy"><img class="layer twin" src="pics/frames-metal-night.jpg" alt="" aria-hidden="true" loading="lazy"></div>
+      </figure>
+      <div class="hang-pick" id="hangPick" role="radiogroup" aria-label="Frames">
+        <button type="button" role="radio" aria-checked="true">Old gilt on green plaster</button>
+        <button type="button" role="radio" aria-checked="false">Wood on rose limewash</button>
+        <button type="button" role="radio" aria-checked="false">Metal on ink seagrass</button>
+      </div>
+      <p class="hang-night"><button type="button" id="hangNight" aria-pressed="false">See it at night</button></p>
+    </section>
+
+    <!-- 4. Press play -->
+    <section class="play" id="play" aria-labelledby="play-title">
+      <div class="play-head">
+        <h2 id="play-title">Press play. Watch it wake.</h2>
+        <p>The sleeve opens, the record slides out, the arm swings over. Recorded from the app.</p>
+      </div>
+      <figure class="screen" id="screen">
+        <video muted loop playsinline preload="none" poster="film/open-listening-room.jpg" data-src="film/open-listening-room.mp4"></video>
+      </figure>
+    </section>
+
+    <!-- 5. Three views of one desk -->
+    <section class="views" id="views" aria-labelledby="views-title">
+      <h2 id="views-title">Three ways to sit with it.</h2>
+      <div class="fan" id="fan">
+        <button type="button" class="leaf on"><img src="pics/view-room.jpg" alt="" loading="lazy"><span><b>Listening Room</b><em>Across the desk, near or far.</em></span></button>
+        <button type="button" class="leaf"><img src="pics/view-above.jpg" alt="" loading="lazy"><span><b>From Above</b><em>The deck and sleeve, seen from your chair.</em></span></button>
+        <button type="button" class="leaf"><img src="pics/view-blurred.jpg" alt="" loading="lazy"><span><b>Blurred Cover</b><em>The turntable floating on your album's colours.</em></span></button>
+      </div>
+    </section>
+
+    <!-- 6. What it does -->
+    <section class="more" id="more" aria-labelledby="more-title">
+      <h2 id="more-title">And it keeps going.</h2>
+      <div class="more-cols">
+        <ul class="does" id="does">
+          <li tabindex="0" data-film="song-change" class="on"><b>It plays along</b><span>Apple Music and Spotify. Change the song there and the record changes here.</span></li>
+          <li tabindex="0" data-film="rope-to-music"><b>Lights that listen</b><span>A neon rope you bend into any shape, hexagon panels, and speaker rings in your album's colours.</span></li>
+          <li tabindex="0" data-film="rope-flow"><b>Colour that drifts</b><span>Let the rope flow slowly through its colours when you want the room calm.</span></li>
+          <li tabindex="0" data-film="open-from-above"><b>Hands on</b><span>Drag the tonearm, flick the record, hold it to slow the song down.</span></li>
+          <li tabindex="0" data-film="open-blurred-cover"><b>Your own pressing</b><span>Twenty-five turntable finishes, your own record designs, four lamps and five desk woods.</span></li>
+        </ul>
+        <figure class="more-screen" id="moreScreen"></figure>
+      </div>
+      <p class="also">Also in the box: a shelf of every record you've played, a year-in-music recap, animated covers, and the room as your screen saver.</p>
+    </section>
+
+    <!-- 7. Take it home -->
+    <section class="acquire" id="acquire" aria-labelledby="acq-title">
+      <div class="room-art"><img class="layer" src="pics/acquire-night.jpg" alt="" loading="lazy"><img class="layer twin" src="pics/acquire-day.jpg" alt="" aria-hidden="true" loading="lazy"></div>
+      <div class="acq-card">
+        <h2 id="acq-title">Spindle™ for Mac</h2>
+        <p class="acq-price"><span class="now" data-price="sale">$9.99</span></p>
+        <p class="acq-note">Launch price. It goes up to <span data-price="regular">$14.99</span> on January 1, 2027.</p>
+        <p class="acq-note" id="currencyNote">Shown in US dollars.</p>
+        <ul class="acq-terms">
+          <li>One payment, no subscription</li>
+          <li>Free updates to Spindle 2</li>
+          <li>One license per Mac</li>
+          <li>Needs macOS 14 Sonoma or later on a Mac with Apple silicon (M1 or newer), and Apple Music or Spotify</li>
+        </ul>
+        <a class="pill solid wide" href="#acquire" data-buy>Buy for <span data-price="sale">$9.99</span></a>
+        <p class="acq-fine" id="download">Not sure yet? <a href="https://github.com/AL1390/Spindle/releases/latest/download/Spindle.dmg" data-download>Download Spindle</a> and use everything free for 3 days. <span class="ends">Launch price until <time datetime="2026-12-31">December 31</time> (Pacific time). <span id="countdown"></span></span></p>
+        <p class="acq-fine">By buying you agree to the <a href="terms.html">Terms</a>, including refunds. Checkout and payment are handled by Polar, the seller of record.</p>
+        <details class="acq-fine"><summary>How to open Spindle the first time</summary>
+          <ol>
+            <li>Open Spindle.dmg and drag Spindle into your Applications folder.</li>
+            <li>Open Spindle from Applications. macOS will say it can't verify Spindle: click <strong>Done</strong>. Spindle isn't notarized by Apple yet, so this is expected.</li>
+            <li>Open <strong>System Settings › Privacy &amp; Security</strong>, scroll down to Security and click <strong>Open Anyway</strong> next to Spindle (within an hour of step 2).</li>
+            <li>Enter your Mac password or use Touch ID, then click <strong>Open Anyway</strong> again.</li>
+          </ol>
+          <p>You only do this once. On macOS 14 you can instead Control-click Spindle and choose Open.</p>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <p class="foot-ask">Found a bug or have an idea? <a href="feedback.html">Tell me what to build next</a>.</p>
+    <nav aria-label="Footer"><a href="https://www.instagram.com/spindleformac/" target="_blank" rel="noopener me">Instagram</a><a href="https://www.tiktok.com/@spindleformac" target="_blank" rel="noopener me">TikTok</a><a href="feedback.html">Feedback</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    <p>Spindle finds album art and artist pictures online for the songs you play; they belong to their owners. Pictures here show original artwork made for Spindle.</p>
+    <p>Apple Music, AirPlay, HomePod, Mac and macOS are trademarks of Apple Inc. Spotify is a trademark of Spotify AB. Spindle is not affiliated with or endorsed by Apple or Spotify.</p>
+    <p>Questions or refunds: <a href="mailto:hello@spindlemac.com">hello@spindlemac.com</a></p>
+    <p>Spindle™ and the Spindle logo are trademarks of Spindle. © 2026 Spindle. All rights reserved.</p>
+  </footer>
+
+  <div class="theme-dial" id="themeDial" title="Sunset or afternoon"></div>
+
+  <div class="printer" id="printer" role="dialog" aria-modal="true" aria-labelledby="receiptTitle" hidden>
+    <div class="printer-body">
+      <div class="slot" aria-hidden="true"></div>
+      <div class="paper" id="paper">
+        <img class="r-brand" src="assets/logo-light.png" alt="Spindle">
+        <p class="r-sub" id="receiptTitle">Thank you for your order</p>
+        <dl class="r-lines">
+          <div><dt>Date</dt><dd id="rDate"></dd></div>
+          <div><dt>Order</dt><dd id="rOrder"></dd></div>
+          <div><dt>Email</dt><dd id="rEmail"></dd></div>
+        </dl>
+        <div class="r-item"><span>Spindle for Mac<br><small>See Polar's email for the amount charged</small></span><span id="rPrice"></span></div>
+        <div class="r-total"><span>Paid</span><span id="rTotal"></span></div>
+        <p class="r-note">Your license key is on its way to <strong id="rEmail2"></strong>. Copy it from the email, open Spindle and click Paste Key. <a href="thanks.html">Download and setup steps</a></p>
+        <div class="r-grooves" aria-hidden="true"></div>
+        <button class="r-close" id="rClose">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="logo.js"></script>
+  <script src="site.js"></script>
+  <script src="vendor/anime.umd.min.js"></script>
+  <script src="dial.js"></script>
+  <script src="theme.js"></script>
+  <script src="next.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@polar-sh/checkout@0.6.0/dist/embed.global.js" integrity="sha384-e96p3bMSNUJbavzl83jvbh/LCSQfSkbXCpnzovVeJvZR7Cs9PJEEIlJnmC3khotO" crossorigin="anonymous" defer></script>
+</body>
+</html>

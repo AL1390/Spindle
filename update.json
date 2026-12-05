@@ -1,0 +1,49 @@
+{
+ "version": "2.3",
+ "build": 12,
+ "url": "https://github.com/AL1390/Spindle/releases/latest/download/Spindle.dmg",
+ "sha256": "aaa47b7cb179eaaa4fe3dc09647aba54c0cfef9bd46fc36ad730c3b95fb0d645",
+ "size": 626487296,
+ "notes": [
+  {
+   "symbol": "paintpalette.fill",
+   "title": "Dress the wall",
+   "text": "Wallpapers, limewash, plaster and wood panels for the Listening Room, lit by every lamp in it. Settings \u2192 Listening Room \u2192 Room Wallpaper."
+  },
+  {
+   "symbol": "photo.on.rectangle.angled",
+   "title": "Hang what you love",
+   "text": "Up to nine frames in old gilt, wood or metal, with your photos or Spindle's own prints. Settings \u2192 Listening Room \u2192 Frames."
+  },
+  {
+   "symbol": "sparkles",
+   "title": "Smoother and tidier",
+   "text": "Choose which screens Spindle shows on, a sharper record label, and fixes for the cursor over other apps, Blurred Cover, the lights and held records."
+  },
+  {
+   "symbol": "drop.fill",
+   "title": "Covers that bloom",
+   "text": "When the album changes, the new cover spreads over the old one like watercolour on paper."
+  },
+  {
+   "symbol": "book.fill",
+   "title": "Open the album",
+   "text": "Click the album to open it: the artists on the left, the songs on the right (Keys, Bento or Cards). Click a song to play it."
+  },
+  {
+   "symbol": "opticaldisc.fill",
+   "title": "Design your record",
+   "text": "Pick a pattern and colours, press Save, and keep your own records in a list."
+  },
+  {
+   "symbol": "lightbulb.2.fill",
+   "title": "Warmer lamps",
+   "text": "Soft-white to cool-white sliders, blended desk-light scenes, and a Neon cube whose colours flow around the band."
+  },
+  {
+   "symbol": "textformat",
+   "title": "One look",
+   "text": "Spindle now speaks in two typefaces: bold for titles, light for everything else."
+  }
+ ]
+}

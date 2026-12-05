@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Thank you — Spindle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Geist:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="gallery.css">
+  <link rel="stylesheet" href="legal.css">
+  <style>
+    .thanks { max-width: 640px; }
+    .thanks h1 { margin-bottom: 14px; }
+    /* The app's album-title face: San Francisco, heaviest weight, wide. */
+    .legal h1.bold-wide { font-family: -apple-system, "SF Pro Display", "Helvetica Neue", system-ui, sans-serif; font-weight: 900; font-stretch: 125%; letter-spacing: -0.01em; font-size: clamp(38px, 5.4vw, 64px); line-height: 1.02; text-wrap: balance; }
+    .thanks .lede { font-size: 18px; color: rgba(242, 237, 228, .82); margin: 0 0 30px; }
+    .thanks .cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 40px; }
+    .thanks .cta .pill-solid { color: #000; text-decoration: none; }
+    .steps { list-style: none; counter-reset: s; padding: 0; margin: 0 0 34px; display: grid; gap: 18px; }
+    .steps li { counter-increment: s; display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 14px; align-items: start; }
+    .steps li::before { content: counter(s); font-family: var(--bold); font-weight: 900; font-stretch: 125%; font-size: 30px; line-height: 1; color: var(--cream); opacity: .85; }
+    .steps b { display: block; font-weight: 500; margin-bottom: 3px; }
+    .steps span { color: rgba(242, 237, 228, .72); }
+    .thanks details { margin-top: 8px; color: rgba(242, 237, 228, .72); }
+    .thanks summary { cursor: pointer; color: var(--cream); }
+    .thanks .fine { font-size: 14px; color: rgba(242, 237, 228, .6); }
+  </style>
+</head>
+<body>
+  <header class="top legal-top">
+    <a class="logo" href="index.html" aria-label="Spindle home"><canvas class="logo-canvas" width="360" height="180" aria-hidden="true"></canvas><video class="logo-src" muted loop playsinline autoplay aria-hidden="true"><source src="assets/logo-idle.mp4" type="video/mp4"></video></a>
+    <a class="back" href="index.html">Back to Spindle</a>
+  </header>
+  <main class="legal thanks">
+    <h1 class="bold-wide">Thank you for your purchase.</h1>
+    <p class="lede">Your license key is on its way to your inbox in an email from Polar, the store that handled your order.</p>
+    <div class="cta">
+      <a class="pill pill-solid" href="https://github.com/AL1390/Spindle/releases/latest/download/Spindle.dmg">Download Spindle</a>
+    </div>
+
+    <ol class="steps">
+      <li><div><b>Download and install</b><span>Open Spindle.dmg and drag Spindle into your Applications folder. Already have the free trial? Skip this step.</span></div></li>
+      <li><div><b>Copy your key</b><span>In the email from Polar, select your license key (it starts with SPINDLE) and copy it.</span></div></li>
+      <li><div><b>Click Paste Key</b><span>Open Spindle and choose <b style="display:inline">Enter License Key…</b> (in Settings › General, or Spindle's menu). Click <b style="display:inline">Paste Key</b> and you're done. The key works on one Mac at a time.</span></div></li>
+    </ol>
+
+    <details>
+      <summary>macOS says it can't verify Spindle</summary>
+      <p>Spindle isn't notarized by Apple yet, so the first time you open it, macOS asks. Click <strong>Done</strong>, then open <strong>System Settings › Privacy &amp; Security</strong>, scroll to Security and click <strong>Open Anyway</strong> next to Spindle. You only do this once.</p>
+    </details>
+
+    <p class="fine">No email after a few minutes? Check your spam folder, or write to <a href="mailto:hello@spindlemac.com">hello@spindlemac.com</a> with the email you bought with.</p>
+  </main>
+  <footer class="foot">
+    <img class="logo-still" src="assets/logo-dark.png" alt="Spindle" width="140" height="70">
+    <nav aria-label="Footer"><a href="feedback.html">Feedback</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    <p>Spindle™ and the Spindle logo are trademarks of Spindle. © 2026 Spindle. All rights reserved.</p>
+  </footer>
+  <script src="logo.js"></script>
+</body>
+</html>

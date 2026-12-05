@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy — Spindle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Geist:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="gallery.css">
+  <link rel="stylesheet" href="legal.css">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<body>
+  <header class="top legal-top">
+    <a class="logo" href="index.html" aria-label="Spindle home"><canvas class="logo-canvas" width="360" height="180" aria-hidden="true"></canvas><video class="logo-src" muted loop playsinline autoplay aria-hidden="true"><source src="assets/logo-idle.mp4" type="video/mp4"></video></a>
+    <a class="back" href="index.html">Back to Spindle</a>
+  </header>
+  <main class="legal">
+    <h1>Privacy</h1>
+    <p class="updated">Last updated December 1, 2026</p>
+    <p>Spindle is a Mac app made by one person in Canada. It has no accounts, ads or tracking, and I don't sell or share your information for advertising. This page lists everything that leaves your Mac or reaches me, and why.</p>
+
+    <h2>Who I am</h2>
+    <p>Spindle is made by an independent developer in Canada, who is responsible for your information under this policy. Email: <a href="mailto:hello@spindlemac.com">hello@spindlemac.com</a>.</p>
+
+    <h2>What the app sends</h2>
+    <ul>
+      <li><strong>Song details, for artwork.</strong> When a song plays, Spindle sends the song, album and artist names and your region (like "ca") to Apple's public iTunes search. It also loads public Apple Music album and artist pages for covers, artist photos and moving covers. Apple sees your IP address, as with any web request. You can turn off "Find covers online" in Settings.</li>
+      <li><strong>Song details, for credits.</strong> Only if you turn on song credits, Spindle sends the song and artist names to MusicBrainz, an open music database run by the MetaBrainz Foundation.</li>
+      <li><strong>Your license key, to check it.</strong> When you enter your key, and about every three days after that, Spindle checks it with Polar, the store that sold it. It sends the key, your Mac's model (like "Mac15,12", not its name) and a scrambled ID made from your Mac's hardware ID, so one license stays on one Mac. The hardware ID itself never leaves your Mac. Removing Spindle from its settings frees the license.</li>
+      <li><strong>Update checks.</strong> Once a day Spindle asks this website (hosted on GitHub Pages) whether there's a new version, sending only Spindle's version number (and, like any request, your IP address). Updates download from GitHub. You can turn this off in Settings › About.</li>
+      <li><strong>Feedback, only when you send it.</strong> Spindle sends what you write, and your email if you type it. If you tick the box, it also sends your Spindle settings, your Mac model, macOS version and screen setup. License details and listening history are never included.</li>
+    </ul>
+    <p>Your listening history, your records shelf and your settings stay on your Mac. Spindle reads what's playing in Apple Music or Spotify on your Mac; it never signs in to either service.</p>
+    <p><strong>Sound for the lights.</strong> If the room's lights or meters follow the music, macOS asks you to let Spindle hear your Mac's sound. Spindle only measures how loud it is and how much bass there is, as it plays. Nothing is recorded, saved or sent.</p>
+    <p><strong>Camera and microphone.</strong> If you choose to hide Spindle during calls, it only checks whether a camera or microphone is in use. It never turns them on, sees or hears anything.</p>
+
+    <h2>What this website collects</h2>
+    <ul>
+      <li><strong>No tracking.</strong> No analytics, no ad pixels, no tracking cookies. The site saves one note in your browser for the current visit, so the intro animation doesn't replay.</li>
+      <li><strong>Fonts and scripts.</strong> Pages load fonts from Google Fonts and some scripts from jsDelivr, so those services see your IP address.</li>
+      <li><strong>Buying.</strong> Polar runs checkout and is the seller of record. It handles payment, tax and your receipt, and may use its own cookies in the checkout window. Your card details go to Polar, never to me. I see your name, email, country, what you bought and your license key, so I can help you and give refunds. See Polar's <a href="https://polar.sh/legal/privacy-policy" rel="noopener">privacy policy</a>.</li>
+      <li><strong>The feedback form.</strong> What you type (and your email, if you give it) is stored by Netlify, which handles the form, and emailed to my Gmail inbox. I only use your email to reply.</li>
+      <li><strong>Server logs.</strong> GitHub, which hosts this site, keeps short-lived logs of visits (such as IP address and browser) to run and protect the site.</li>
+    </ul>
+
+    <h2>Why I use it</h2>
+    <ul>
+      <li>Checking your license, selling to you and giving refunds: to carry out our agreement.</li>
+      <li>Artwork, credits and update checks: to make the app work the way you'd expect (legitimate interest).</li>
+      <li>Feedback and replies: because you choose to send it.</li>
+      <li>Purchase records: tax and accounting laws require them to be kept.</li>
+    </ul>
+
+    <h2>Who else handles it</h2>
+    <p>Polar (store), GitHub (website and update downloads), Netlify (feedback form), Google (Gmail and Google Fonts), jsDelivr (scripts), Apple (artwork lookups) and the MetaBrainz Foundation (credits). Most are in the United States, so your information may be handled outside Canada and your own country, under each company's own privacy terms.</p>
+
+    <h2>How long it's kept</h2>
+    <ul>
+      <li>Feedback: up to 2 years, then deleted. Sooner if you ask.</li>
+      <li>Purchase records: as long as tax law requires (6 years in Canada).</li>
+      <li>Server logs: briefly, under GitHub's own policy.</li>
+    </ul>
+
+    <h2>On your Mac</h2>
+    <p>Spindle keeps your settings, your play history and a cache of artwork and credits on your Mac. Settings › About › Remove Spindle deletes all of them and frees your license. If you drag the app to the Trash instead, also delete <code>~/Library/Application Support/Spindle</code> and Spindle's preferences file in <code>~/Library/Preferences</code>.</p>
+
+    <h2>Your rights</h2>
+    <p>You can ask to see, correct, delete or get a copy of your information, object to how it's used, or withdraw consent. Email <a href="mailto:hello@spindlemac.com">hello@spindlemac.com</a> or use the <a href="feedback.html">feedback page</a>; I'll answer within 30 days. If you're unhappy with my answer, you can complain to the Office of the Privacy Commissioner of Canada (priv.gc.ca) or to the data protection authority where you live.</p>
+
+    <h2>Children</h2>
+    <p>Spindle isn't aimed at children under 13, and I don't knowingly collect their information. If you think a child has sent me something, write and I'll delete it.</p>
+
+    <h2>Security</h2>
+    <p>Everything Spindle sends goes over encrypted connections (HTTPS), and I keep what I receive to a minimum.</p>
+
+    <h2>Changes</h2>
+    <p>If this changes, the new version will be posted here with a new date.</p>
+  </main>
+  <footer class="foot">
+    <img class="logo-still" src="assets/logo-dark.png" alt="Spindle" width="140" height="70">
+    <nav aria-label="Footer"><a href="feedback.html">Feedback</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    <p>Apple Music, Mac and macOS are trademarks of Apple Inc. Spotify is a trademark of Spotify AB. Spindle is not affiliated with Apple or Spotify.</p>
+    <p>Spindle™ and the Spindle logo are trademarks of Spindle. © 2026 Spindle. All rights reserved.</p>
+  </footer>
+  <script src="logo.js"></script>
+</body>
+</html>
