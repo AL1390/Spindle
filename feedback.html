@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Send an idea or a bug — Spindle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Geist:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="feedback.css">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<body class="fb-page">
+  <header class="top">
+    <a class="logo" href="index.html#top" aria-label="Spindle home"><canvas class="logo-canvas" width="360" height="180" aria-hidden="true"></canvas><video class="logo-src" muted loop playsinline autoplay aria-hidden="true"><source src="assets/logo-idle.mp4" type="video/mp4"></video></a>
+    <a class="btn btn-small btn-quiet" href="index.html">Back to Spindle</a>
+  </header>
+
+  <main class="fb-wrap">
+    <div class="fb-intro">
+      <h1>Tell me what to build next.</h1>
+      <p>I read every message myself. Bugs get fixed first; good ideas go straight onto the list.</p>
+    </div>
+
+    <form class="fb-card" id="fb" name="feedback" method="POST" data-netlify="true" netlify-honeypot="company" novalidate>
+      <input type="hidden" name="form-name" value="feedback">
+      <!-- Filled in only by messages sent from inside Spindle; declared here so the form keeps them. -->
+      <input type="hidden" name="source" value="website">
+      <input type="hidden" name="reply" value="">
+      <textarea name="setup" hidden></textarea>
+      <p class="hp" aria-hidden="true"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
+
+      <fieldset class="kinds">
+        <legend>This is about</legend>
+        <label><input type="radio" name="kind" value="Bug" checked><span>Something's broken</span></label>
+        <label><input type="radio" name="kind" value="Idea"><span>An idea</span></label>
+        <label><input type="radio" name="kind" value="Other"><span>Something else</span></label>
+      </fieldset>
+
+      <label class="field">
+        <span class="field-name">In a few words</span>
+        <input name="title" required maxlength="120" placeholder="The record keeps spinning after I pause">
+      </label>
+
+      <label class="field">
+        <span class="field-name" data-for="Bug">What happened</span>
+        <span class="field-name" data-for="Idea" hidden>What would you like Spindle to do</span>
+        <span class="field-name" data-for="Other" hidden>Your message</span>
+        <textarea name="details" rows="4" required maxlength="4000"></textarea>
+      </label>
+
+      <div class="bug-only">
+        <label class="field">
+          <span class="field-name">How do I make it happen?</span>
+          <textarea name="steps" rows="4" maxlength="4000">1. </textarea>
+          <span class="hint">The steps, one per line, from opening Spindle to the bug.</span>
+        </label>
+        <label class="field">
+          <span class="field-name">What did you expect instead?</span>
+          <input name="expected" maxlength="400">
+        </label>
+        <label class="field">
+          <span class="field-name">Your Mac and macOS <em>(optional)</em></span>
+          <input name="mac" maxlength="120" placeholder="MacBook Air M2, macOS 26.1">
+        </label>
+        <p class="settings-note">Sending from inside Spindle (Help → Send Feedback) can attach your settings, so the bug is easy to recreate.</p>
+      </div>
+
+      <label class="field">
+        <span class="field-name">Your email <em>(optional, only to reply)</em></span>
+        <input name="email" type="email" maxlength="200" autocomplete="email" placeholder="you@example.com">
+      </label>
+
+      <button class="btn wide" type="submit" id="send">Send</button>
+      <p class="fb-error" id="fbError" role="alert" hidden></p>
+    </form>
+
+    <div class="fb-done" id="fbDone" hidden tabindex="-1">
+      <h2>Got it. Thank you.</h2>
+      <p id="fbDoneText">I'll read it soon.</p>
+      <a class="btn btn-quiet" href="feedback.html">Send another</a>
+    </div>
+  </main>
+  <footer class="foot" style="text-align:center;padding:2rem 1rem;font-size:.85rem;opacity:.8"><nav aria-label="Footer" style="display:flex;gap:1.5rem;justify-content:center"><a href="index.html">Spindle</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:hello@spindlemac.com">hello@spindlemac.com</a></nav></footer>
+
+  <script src="logo.js"></script>
+  <script src="buddies.js"></script>
+  <script src="feedback.js"></script>
+</body>
+</html>

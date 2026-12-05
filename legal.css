@@ -1,0 +1,15 @@
+/* Privacy and terms pages: the gallery's black wall, a single readable column. */
+.legal { max-width: 680px; margin: 0 auto; padding: 150px 24px 100px; }
+.legal h1 { font-size: clamp(44px, 6vw, 76px); line-height: 1; margin-bottom: 14px; }
+.legal .updated { color: var(--faint); font-size: 14px; margin: 0 0 56px; }
+.legal h2 { font-size: 28px; margin: 52px 0 10px; }
+.legal p, .legal li { color: rgba(242, 237, 228, .84); }
+.legal ul { padding-left: 1.1em; }
+.legal li { margin: 6px 0; }
+.legal a { color: var(--cream); text-decoration-color: rgba(242, 237, 228, .35); text-underline-offset: 3px; }
+.legal a:hover { text-decoration-color: var(--cream); }
+.legal-top .back { color: var(--dim); text-decoration: none; font-size: 14px; }
+.legal-top .back:hover { color: var(--cream); }
+/* Titles in Spindle's bold face (see gallery.css). */
+.legal h1 { font-size: clamp(36px, 5.2vw, 64px); line-height: 1.02; }
+.legal h2 { font-size: 24px; margin: 46px 0 10px; }
