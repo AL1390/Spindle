@@ -1,0 +1,140 @@
+{
+ "version": "2.3",
+ "build": 51,
+ "url": "https://github.com/AL1390/Spindle/releases/latest/download/Spindle.dmg",
+ "sha256": "7d89f682f4765152a36dd3a6bb79d64d7231e4c9dd0af0957204ba51eda7288f",
+ "size": 908994048,
+ "notes": [
+  {
+   "symbol": "rectangle.3.group.fill",
+   "title": "Touch Bar buttons",
+   "text": "On a Mac with a Touch Bar, choose which buttons Spindle puts there: presets, lights with a glow when they're on, play and skip, day and night. Pick each button's colour, or none, and show them on the Spindle desktop or all the time."
+  },
+  {
+   "symbol": "music.mic",
+   "title": "A room for each artist",
+   "text": "Give a preset an artist in Settings, and your whole room fades into it whenever they play. Play someone else and your own room comes back."
+  },
+  {
+   "symbol": "lamp.desk.fill",
+   "title": "A shorter Prism cube",
+   "text": "Choose Tall or Short for the Prism cube lamp, so it stays clear of what's on your wall."
+  },
+  {
+   "symbol": "wrench.and.screwdriver.fill",
+   "title": "Fixes",
+   "text": "The stand light now pulses with the bass at any brightness. No more box in the backlight when you pick up the album, or lines near the lamp. The lock screen's little cover now responds to clicks, and after your Mac wakes it opens with its full background."
+  },
+  {
+   "symbol": "lamp.desk.fill",
+   "title": "Six new desk lamps",
+   "text": "Paper lantern, Mushroom, Banker's lamp, Pleated shade, Halo ring and Fluted column. Each one lights the wall, the desk and your frames in its own way."
+  },
+  {
+   "symbol": "square.stack.fill",
+   "title": "Shelf albums can follow the artist",
+   "text": "The little albums on your shelves now have Changes with the artist and Animated cover, just like the ones on the wall."
+  },
+  {
+   "symbol": "display.2",
+   "title": "The menu bar knows which screen you're on",
+   "text": "With a setup for each screen, the menu bar player now changes the screen you open it on, and each screen keeps its own choices."
+  },
+  {
+   "symbol": "music.mic",
+   "title": "Wall albums that follow the artist",
+   "text": "Turn on Changes with the artist and an album on your wall changes to another one by whoever is playing, painting in over the old cover. If there isn't another, it shows a backup cover you pick, or a da Vinci painting."
+  },
+  {
+   "symbol": "play.rectangle.fill",
+   "title": "Moving covers on the wall",
+   "text": "Turn on Animated cover and a wall album plays its moving cover while music plays, in step across your screens."
+  },
+  {
+   "symbol": "blinds.horizontal.closed",
+   "title": "Blind shadows that line up",
+   "text": "The evening stripes now run straight across the desk, the turntable and the record."
+  },
+  {
+   "symbol": "checkmark.circle.fill",
+   "title": "Smoother, with fixes",
+   "text": "Dragging the arm to the middle of a song now stays there, presets remember the walls on every screen, and two screens, song changes and open albums behave better."
+  },
+  {
+   "symbol": "lamp.table.fill",
+   "title": "Little lamps for your shelves",
+   "text": "Pick Lamp for a place on a shelf: twelve small lamps, from a mushroom and a lava lamp to a candle and neon signs. Click one in the room to switch it off or on, with the same soft fade as the desk lamp."
+  },
+  {
+   "symbol": "lock.display",
+   "title": "A new lock screen player",
+   "text": "The Full Cover screen saver has a smaller clear glass player, clear of the sign-in area. Click the big cover to tuck it into the player, and click or drag it to bring it back. The big cover is sharper, the player resizes smoothly, and both are gone the moment you unlock."
+  },
+  {
+   "symbol": "waveform",
+   "title": "The player's wave follows your song",
+   "text": "The little wave in the lock screen player now moves with the music that is really playing. The Full Cover is a sharper square with a soft mirrored border, the player eases open and closed more smoothly, and the cover keeps its colour as it goes into the player."
+  },
+  {
+   "symbol": "airpodspro",
+   "title": "It shows what you're listening on",
+   "text": "The player's sound button looks like your AirPods, AirPods Pro, AirPods Max, headphones, Mac or HomePod."
+  },
+  {
+   "symbol": "record.circle",
+   "title": "A steadier spinning record",
+   "text": "The record turns more evenly when your Mac is busy or warm, and song changes interrupt it less."
+  },
+  {
+   "symbol": "lightbulb.fill",
+   "title": "Better hook lights",
+   "text": "Covers keep their own colors under the lights, black covers stay nearly dark, and a wide, soft light now covers the whole sleeve from bottom to top."
+  },
+  {
+   "symbol": "wrench.and.screwdriver",
+   "title": "Fixes",
+   "text": "The full turntable shows on every background, it appears in the room preview in Settings, a moving cover no longer flashes when the album changes, and rain is lighter on your Mac."
+  },
+  {
+   "symbol": "slider.horizontal.3",
+   "title": "Easier Settings",
+   "text": "The long pages are split into tabs, and wallpapers show one material at a time, so there's much less scrolling."
+  },
+  {
+   "symbol": "cube",
+   "title": "Your own 3D models on shelves",
+   "text": "Pick Model for a place on a shelf, choose a GLB, USDZ, OBJ or STL file, then turn and size it. It stays on your Mac."
+  },
+  {
+   "symbol": "music.note.list",
+   "title": "The whole album on the sleeve",
+   "text": "Albums with guest artists could show only one or two songs on the back of the sleeve. They now list every song."
+  },
+  {
+   "symbol": "sparkles.tv",
+   "title": "Full Cover, sharp in the middle, dreamy around it",
+   "text": "The cover in the middle is at full quality and fades smoothly into a soft glassy reflection of itself on every side. The edge is wavy, never straight, and it drifts slowly."
+  },
+  {
+   "symbol": "light.max",
+   "title": "Hook lights, one album at a time",
+   "text": "Each album on hooks can have its own light colours, mode and music. Twins now follows the beat of the song. Changing the wallpaper no longer shows a doubled cover."
+  },
+  {
+   "symbol": "hand.tap.fill",
+   "title": "Choose what each album does",
+   "text": "Pick open, shuffle, play or nothing for each wall album on its own."
+  },
+  {
+   "symbol": "hifispeaker.2.fill",
+   "title": "Two colours on the speakers",
+   "text": "With album colours, the speaker rings can glow one colour or two: the left and right speakers take different colours of the cover and fade between them."
+  },
+  {
+   "symbol": "music.mic",
+   "title": "Who's on the album",
+   "text": "Open a hung album or playlist to see its artists. Play a song from it and the page follows that song."
+  }
+ ],
+ "minBuild": 21
+}
