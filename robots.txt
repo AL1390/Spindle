@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spindlemac.com/sitemap.xml

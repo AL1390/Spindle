@@ -1,0 +1,37 @@
+/* Feedback, privacy, terms and thanks, in the main site's look. */
+body.sub main { width:min(700px, 100% - 48px); padding:56px 0 30px; }
+.prose h1, .prose h2 { font-family:var(--bold); font-weight:900; font-stretch:125%; letter-spacing:-.02em; line-height:1.04; }
+.prose h1 { font-size:clamp(32px,5vw,58px); margin:0 0 14px; }
+.prose h2 { font-size:clamp(20px,2.4vw,26px); margin:44px 0 10px; }
+.prose p, .prose li { font-family:var(--thin); font-weight:300; color:var(--ink); }
+.prose .updated, .prose .fine, .prose .hint, .prose .settings-note { color:var(--soft); font-size:14px; }
+.prose .updated { margin:0 0 44px; }
+.prose ul, .prose ol { padding-left:1.15em; } .prose li { margin:6px 0; }
+.prose a { text-decoration-color:var(--line); } .prose a:hover { text-decoration-color:currentColor; }
+.prose .btn { display:inline-block; text-decoration:none; }
+.prose .lede { font-size:19px; margin:0 0 24px; }
+.prose .steps { list-style:none; padding:0; margin:36px 0; display:grid; gap:14px; counter-reset:s; }
+.prose .steps li { display:flex; gap:14px; counter-increment:s; padding:16px 18px; border:1px solid var(--line); border-radius:14px; }
+.prose .steps li::before { content:counter(s); font-family:var(--bold); font-weight:900; font-stretch:125%; }
+.prose .steps li b { display:block; font-weight:500; } .prose .steps li span { color:var(--soft); }
+.prose details { border:1px solid var(--line); border-radius:14px; padding:14px 18px; margin:0 0 24px; } .prose summary { cursor:pointer; font-weight:500; }
+/* Feedback form */
+.fb .fb-intro p { color:var(--soft); margin:0 0 34px; }
+.fb-card { border:1px solid var(--line); border-radius:18px; padding:26px; background:var(--well); }
+.hp { position:absolute; left:-9999px; }
+.kinds { border:0; padding:0; margin:0 0 22px; display:flex; flex-wrap:wrap; gap:8px; }
+.kinds legend { font-size:14px; color:var(--soft); margin-bottom:10px; padding:0; }
+.kinds label { cursor:pointer; } .kinds input { position:absolute; opacity:0; }
+.kinds span { display:inline-block; padding:9px 16px; border-radius:99px; border:1px solid var(--line); font-family:var(--bold); font-weight:900; font-stretch:125%; font-size:12px; transition:background-color .3s, color .3s, border-color .3s; }
+.kinds input:checked + span { background:var(--ink); color:var(--paper); border-color:var(--ink); }
+.kinds input:focus-visible + span { outline:2px solid var(--focus); outline-offset:3px; }
+.field { display:block; margin-bottom:18px; } .field-name { display:block; font-weight:500; margin-bottom:8px; }
+.field-name em { font-style:normal; color:var(--soft); font-weight:400; }
+.field input, .field textarea { width:100%; font:300 16px/1.5 var(--thin); color:var(--ink); background:var(--paper); border:1px solid var(--line); border-radius:10px; padding:12px 14px; resize:vertical; transition:border-color .3s; }
+.field input:focus, .field textarea:focus { outline:none; border-color:var(--ink); }
+.field input::placeholder, .field textarea::placeholder { color:var(--soft); opacity:.7; }
+.hint { display:block; margin-top:6px; } .bug-only[hidden] { display:none; }
+.wide { width:100%; text-align:center; } .prose button.btn { cursor:pointer; font:inherit; }
+.fb-error { color:#c0392b; margin:12px 0 0; } .dark .fb-error { color:#ff8a78; }
+.fb-done { text-align:center; padding:60px 0; } .fb-done p { color:var(--soft); }
+[hidden] { display:none !important; }
